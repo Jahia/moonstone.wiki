@@ -38,7 +38,7 @@
 #### Stories (.stories.[tj]sx)
 * Stories should be written in the CSF ([Component Story Format](https://storybook.js.org/docs/react/api/csf)) and use [template args](https://storybook.js.org/docs/react/writing-stories/args) wherever possible. Using template args allows usage of the [Controls](https://storybook.js.org/docs/react/essentials/controls) in stories out of the box.
 * There should be a story to show each major usage/variant of a component.
-* There should be a ‘playground’ story that allows the user to use the controls to quickly change the props and visually see the changes of the component.
+* There should be a "playground" story that allows the user to use the controls to quickly change the props and visually see the changes of the component.
 
 #### Tests (.spec.ts)
 * Use [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for new components.
