@@ -1,0 +1,1 @@
+Documentation on how to perform a release can be found [here](https://confluence.jahia.com/display/PR/Moonstone+Release+Process)
