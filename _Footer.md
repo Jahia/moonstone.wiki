@@ -1,1 +1,0 @@
-[Moonstone Storybook](https://jahia.github.io/moonstone/)
