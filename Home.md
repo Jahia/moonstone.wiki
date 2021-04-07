@@ -8,7 +8,7 @@ See Moonstone components in action! 🎆
 
 ## Contributing to the Moonstone Repository
 
-### [Technology and Libraries used in Moonstone](Moonstone-Stack)
+### [Technology and Libraries used in Moonstone](Moonstone-Technology)
 
 ### [Building Components](Building-Components)
 
