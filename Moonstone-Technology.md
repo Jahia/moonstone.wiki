@@ -1,11 +1,11 @@
 # Technology and Libraries used in Moonstone
-* React
-* Typescript
-* Storybook
-* SCSS
-* Jest
-* React Testing Library
-* CircleCI
+* [React](https://reactjs.org/)
+* [Typescript](https://www.typescriptlang.org/)
+* [Storybook](https://storybook.js.org/)
+* [SCSS](https://sass-lang.com/)
+* [Jest](https://jestjs.io/)
+* [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
+* [CircleCI](https://circleci.com/)
 
 For more general information about contributing to Jahia repositories, see the [CONTRIBUTING.md file in the repo](https://github.com/Jahia/moonstone/blob/develop/CONTRIBUTING.md).
 
