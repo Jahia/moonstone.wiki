@@ -71,9 +71,7 @@ Components should be designed by a designer prior to the component being develop
 * Aim to write tests in a way that an end-user would use the component instead of [testing implementation details](https://kentcdodds.com/blog/testing-implementation-details).
 
 ### Pull Requests
-* Ensure there’s an appropriate label on the PR. The label will be used to determine the version level to increment for the next release.
-When merging a PR into the `develop` branch, use the "Squash and Merge" method so that the commit history is clean.
-* After merging, the branch is automatically deleted on Github.
+[Creating Pull Requests](Creating-Pull-Requests)
 
 ### Releasing
-* Documentation on how to perform a release can be found [here](https://confluence.jahia.com/display/PR/Moonstone+Release+Process)
+[Making Releases](Making-Releases)
