@@ -1,11 +1,11 @@
-* Moonstone uses the [gitflow branching methodology](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). Create feature branches off of the develop branch. Branches should be named with the Jira ticket number, e.g., "MOON-555".
-* Commit messages should have this format: "MOON-jira_ticket_number: Short description in the present tense".
+* Moonstone uses the [gitflow branching methodology](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). Create feature branches off of the develop branch.
+* Commit messages should follow the [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/).
 * These files should exist for each component:
   * `[ComponentName].tsx` with the actual React component code
   * `[ComponentName].types.ts` to contain the types and any type-related information
   * `[ComponentName].scss` with any styles
-  * `[ComponentName].stories.[tj]sx` with the Storybook stories
-  * `[ComponentName].spec.[tj]s` with tests for the component
+  * `[ComponentName].stories.tsx` with the Storybook stories
+  * `[ComponentName].spec.[tj]sx` with tests for the component
   * `[ComponentName].md` with additional documentation
   * `index.ts` to export the component
 * All components should be named in [PascalCase](http://wiki.c2.com/?PascalCase).
